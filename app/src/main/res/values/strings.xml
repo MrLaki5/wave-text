@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">WaveText</string>
+    <string name="no_motion_sensor">This device has no motion sensor, so Air Wave cannot run. Use LED Banner instead.</string>
+
+    <string name="tab_message">Message</string>
+    <string name="tab_icons">Icons</string>
+    <string name="tab_presets">Presets</string>
+    <string name="tab_tune">Tune</string>
+
+    <string name="message_label">Message</string>
+    <string name="message_preview">Preview: %1$s</string>
+    <string name="fit_ok">Fits one swing. About %1$d characters fit at %2$d Hz.</string>
+    <string name="fit_too_long">Too long for one swing. About %1$d characters fit at %2$d Hz, so the end may be cut off.</string>
+    <string name="unsupported_characters">Some characters are not in the LED font and show as boxes.</string>
+    <string name="insert_icon">Insert icon</string>
+    <string name="mode">Mode</string>
+    <string name="mode_air_wave">Air Wave</string>
+    <string name="mode_banner">LED Banner</string>
+    <string name="font_height">Letter height</string>
+    <string name="rows_count">%1$d rows</string>
+    <string name="color">Color</string>
+    <string name="color_red">Red</string>
+    <string name="color_amber">Amber</string>
+    <string name="color_green">Neon green</string>
+    <string name="color_cyan">Cyan</string>
+    <string name="color_blue">Electric blue</string>
+    <string name="color_white">White</string>
+    <string name="color_custom">Custom color</string>
+    <string name="hue">Hue</string>
+    <string name="saturation">Saturation</string>
+    <string name="start_air_wave">Start Air Wave</string>
+    <string name="start_banner">Start LED Banner</string>
+    <string name="save_preset">Save as preset</string>
+    <string name="hint_air_wave">Dim the room, hold the phone firmly with its screen facing your audience, and swing it side to side.</string>
+    <string name="hint_exit_double_tap">Double-tap the screen to exit.</string>
+    <string name="hint_exit_long_press">Long-press the screen to exit.</string>
+    <string name="flash_warning">Flashing light may affect people with photosensitive epilepsy.</string>
+
+    <string name="new_icon">New %1$d×%1$d icon</string>
+    <string name="edit_icon">Edit icon</string>
+    <string name="icon_name">Name</string>
+    <string name="icon_name_help">Use a–z, 0–9 and _, up to 16 characters</string>
+    <string name="icon_name_taken">Another icon has this name</string>
+    <string name="icon_grid">Drawing grid, %1$d by %1$d pixels</string>
+    <string name="icons_empty">No icons yet. Draw one to use it in your messages.</string>
+    <string name="clear">Clear</string>
+    <string name="invert">Invert</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="ok">OK</string>
+    <string name="delete">Delete</string>
+    <string name="delete_named">Delete %1$s</string>
+    <string name="delete_icon_question">Delete the icon %1$s?</string>
+    <string name="delete_icon_in_use">Messages and presets that use it will show its name as text.</string>
+    <string name="delete_preset_question">Delete the preset “%1$s”?</string>
+
+    <string name="presets_empty">No presets yet. Save a message from the Message tab to keep it here with its color and settings.</string>
+    <string name="preset_name">Preset name</string>
+
+    <string name="tune_wave">Wave</string>
+    <string name="sensitivity">Wave force needed: %1$.0f m/s²</string>
+    <string name="sensitivity_help">Lower starts on a gentler swing. Raise it if text appears by accident.</string>
+    <string name="swing">Swing length: %1$.0f cm</string>
+    <string name="swing_help">Used for the first swing. After that the app learns yours.</string>
+    <string name="return_swing">On the return swing</string>
+    <string name="return_blank">Stay dark</string>
+    <string name="return_both">Show text</string>
+    <string name="tune_light">Light</string>
+    <string name="column_width">Column width</string>
+    <string name="column_width_help">Wider is brighter, thinner is sharper.</string>
+    <string name="pixels_count">%1$d px</string>
+    <string name="letter_spacing">Letter spacing</string>
+    <string name="column_position">Column position on screen</string>
+    <string name="position_left">Left</string>
+    <string name="position_center">Center</string>
+    <string name="position_right">Right</string>
+    <string name="tune_projection">While projecting</string>
+    <string name="orientation">Lock rotation</string>
+    <string name="orientation_current">As held</string>
+    <string name="orientation_portrait">Tall</string>
+    <string name="orientation_landscape">Wide</string>
+    <string name="orientation_unlocked">Off</string>
+    <string name="exit_gesture">Exit with</string>
+    <string name="exit_double_tap">Double-tap</string>
+    <string name="exit_long_press">Long-press</string>
+    <string name="banner_speed">Banner speed</string>
+    <string name="reset_settings">Reset to defaults</string>
+</resources>
