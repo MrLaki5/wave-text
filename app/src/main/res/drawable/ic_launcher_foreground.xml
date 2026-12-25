@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillAlpha="0.36"
+        android:fillColor="#FF1A1A"
+        android:pathData="M27.6,36a2.4,2.4 0,1 1,4.8 0a2.4,2.4 0,1 1,-4.8 0M27.6,42a2.4,2.4 0,1 1,4.8 0a2.4,2.4 0,1 1,-4.8 0M27.6,48a2.4,2.4 0,1 1,4.8 0a2.4,2.4 0,1 1,-4.8 0M27.6,54a2.4,2.4 0,1 1,4.8 0a2.4,2.4 0,1 1,-4.8 0M27.6,60a2.4,2.4 0,1 1,4.8 0a2.4,2.4 0,1 1,-4.8 0M27.6,66a2.4,2.4 0,1 1,4.8 0a2.4,2.4 0,1 1,-4.8 0" />
+    <path
+        android:fillAlpha="0.44"
+        android:fillColor="#FF1A1A"
+        android:pathData="M33.6,72a2.4,2.4 0,1 1,4.8 0a2.4,2.4 0,1 1,-4.8 0" />
+    <path
+        android:fillAlpha="0.52"
+        android:fillColor="#FF1A1A"
+        android:pathData="M39.6,66a2.4,2.4 0,1 1,4.8 0a2.4,2.4 0,1 1,-4.8 0" />
+    <path
+        android:fillAlpha="0.60"
+        android:fillColor="#FF1A1A"
+        android:pathData="M45.6,60a2.4,2.4 0,1 1,4.8 0a2.4,2.4 0,1 1,-4.8 0" />
+    <path
+        android:fillAlpha="0.68"
+        android:fillColor="#FF1A1A"
+        android:pathData="M51.6,54a2.4,2.4 0,1 1,4.8 0a2.4,2.4 0,1 1,-4.8 0" />
+    <path
+        android:fillAlpha="0.76"
+        android:fillColor="#FF1A1A"
+        android:pathData="M57.6,60a2.4,2.4 0,1 1,4.8 0a2.4,2.4 0,1 1,-4.8 0" />
+    <path
+        android:fillAlpha="0.84"
+        android:fillColor="#FF1A1A"
+        android:pathData="M63.6,66a2.4,2.4 0,1 1,4.8 0a2.4,2.4 0,1 1,-4.8 0" />
+    <path
+        android:fillAlpha="0.92"
+        android:fillColor="#FF1A1A"
+        android:pathData="M69.6,72a2.4,2.4 0,1 1,4.8 0a2.4,2.4 0,1 1,-4.8 0" />
+    <path
+        android:fillAlpha="1.00"
+        android:fillColor="#FF1A1A"
+        android:pathData="M75.6,36a2.4,2.4 0,1 1,4.8 0a2.4,2.4 0,1 1,-4.8 0M75.6,42a2.4,2.4 0,1 1,4.8 0a2.4,2.4 0,1 1,-4.8 0M75.6,48a2.4,2.4 0,1 1,4.8 0a2.4,2.4 0,1 1,-4.8 0M75.6,54a2.4,2.4 0,1 1,4.8 0a2.4,2.4 0,1 1,-4.8 0M75.6,60a2.4,2.4 0,1 1,4.8 0a2.4,2.4 0,1 1,-4.8 0M75.6,66a2.4,2.4 0,1 1,4.8 0a2.4,2.4 0,1 1,-4.8 0" />
+</vector>

@@ -1,0 +1,24 @@
+Turn your phone into a light wand. Type a message, dim the room, and wave: WaveText flashes thin columns of light in time with your hand, and your eyes join them into text floating in mid-air.
+
+AIR WAVE
+• Motion-synced: a brisk swing fires the message, and the text keeps its place in the air
+• Uses your display's highest refresh rate
+• Pure black between columns, so only the letters glow
+• Light one direction only, or both
+
+LED BANNER
+• Smooth scrolling dot-matrix text for bright rooms or a phone on a stand
+
+MAKE IT YOURS
+• Two crisp bitmap fonts, 8 and 12 rows tall, with accented Latin, Greek and Cyrillic
+• Classic LED colors, or any color you like
+• Draw 8x8 and 12x12 pixel icons and drop them into your text
+• Save messages with their colors and settings as presets
+
+PRIVATE
+• Works fully offline. No account, no ads, no internet permission
+
+TIPS
+Air Wave works best in a dark room, on an OLED display running at 90 Hz or more. Keep messages short, hold the phone firmly, and make sure there is space around you.
+
+Contains rapidly flashing light, which may affect people with photosensitive epilepsy.
